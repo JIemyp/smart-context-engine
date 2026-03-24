@@ -1,0 +1,38 @@
+{
+  "name": "smart-context-engine",
+  "version": "0.4.0",
+  "description": "RAG-based context memory plugin for OpenClaw. Local embeddings, vector search, automatic context injection.",
+  "type": "module",
+  "main": "plugin/src/index.js",
+  "files": [
+    "plugin/src/",
+    "embeddings/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "reindex": "python3 embeddings/reindex.py",
+    "cleanup": "python3 embeddings/cleanup.py"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "rag",
+    "embeddings",
+    "vector-search",
+    "context-engine",
+    "ai",
+    "memory"
+  ],
+  "author": "Oleksandr Pavlenko",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JIemyp/smart-context-engine.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,31 @@
+# Node
+node_modules/
+dist/
+*.js.map
+*.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# SCE runtime data (never commit)
+*.db
+*.db-shm
+*.db-wal
+.reindex_state.json
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
